@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiChevronDown, FiChevronUp } from 'react-icons/fi';
+import { FiChevronDown, FiChevronUp, FiFileText, FiExternalLink } from 'react-icons/fi';
 import AnimatedSection from '../components/AnimatedSection';
 import { internships } from '../data/portfolio';
 
@@ -96,13 +96,42 @@ const Internships = () => {
                       {item.skills.map(sk => <span key={sk} className="tag" style={{ fontSize: '0.78rem' }}>{sk}</span>)}
                     </div>
 
-                    <button style={{
-                      background: 'none', border: 'none', color: item.accentColor,
-                      fontFamily: 'Space Grotesk', fontSize: '0.82rem', cursor: 'none',
-                      display: 'flex', alignItems: 'center', gap: 6, padding: 0, fontWeight: 600,
-                    }}>
-                      {active === item.id ? <><FiChevronUp /> Hide details</> : <><FiChevronDown /> View details</>}
-                    </button>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
+                      <button style={{
+                        background: 'none', border: 'none', color: item.accentColor,
+                        fontFamily: 'Space Grotesk', fontSize: '0.82rem', cursor: 'none',
+                        display: 'flex', alignItems: 'center', gap: 6, padding: 0, fontWeight: 600,
+                      }}>
+                        {active === item.id ? <><FiChevronUp /> Hide details</> : <><FiChevronDown /> View details</>}
+                      </button>
+
+                      {'documentUrl' in item && item.documentUrl && (
+                        <a
+                          href={encodeURI(item.documentUrl)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={e => e.stopPropagation()}
+                          style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: 6,
+                            padding: '5px 12px',
+                            borderRadius: 50,
+                            fontFamily: 'Space Grotesk',
+                            fontSize: '0.78rem',
+                            fontWeight: 600,
+                            color: item.accentColor,
+                            background: `${item.accentColor}14`,
+                            border: `1px solid ${item.accentColor}38`,
+                            textDecoration: 'none',
+                          }}
+                        >
+                          <FiFileText size={13} />
+                          {item.documentLabel || 'View Document'}
+                          <FiExternalLink size={12} />
+                        </a>
+                      )}
+                    </div>
 
                     <AnimatePresence>
                       {active === item.id && (

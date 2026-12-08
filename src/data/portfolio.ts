@@ -6,7 +6,7 @@ export const personal = {
   name: "Soumily Nayek",
   title: "Aspiring Product Manager · Business Developer · Tech Enthusiast",
   subtitle: "B.Tech. (Hons.) in Mining Engineering · IIT Kharagpur",
-  rollNo: "23M110048",
+  rollNo: "23MI31031",
   email: "soumilynayek05@gmail.com",
   phone: "+91-8972017509",
   location: "IIT Kharagpur, West Bengal, India",
@@ -151,6 +151,8 @@ export const internships = [
       "Conducted teardown of Lovable AI across 12+ different users & competitors, proposing MoSCoW-prioritized architectural UX solutions",
     ],
     skills: ["AI Agent Dev", "Gemini API", "Trello & Telegram API", "Product Teardown", "MoSCoW Prioritization"],
+    documentUrl: "/PM Ready Lovable AI.pdf",
+    documentLabel: "View Lovable AI Teardown",
   },
   {
     id: 6,
@@ -386,6 +388,8 @@ export const competitions = [
       "Suggested routing algorithm filtering large number of network garages to recommend 3 cashless garages, reducing claim costs by 40%",
       "Integrated WhatsApp Business APIs driving over 60% self-service adoption, successfully decreasing call center loads from 80% to 40%",
     ],
+    documentUrl: "/Sundaram Pitch Deck.pdf",
+    documentLabel: "View Pitch Deck",
   },
   {
     id: 7,
@@ -404,6 +408,8 @@ export const competitions = [
       "Designed vernacular app integrating IVR financial literacy modules, effectively empowering underserved low literacy rural demographics",
       "Conceptualized digital marketplaces directly connecting rural micro entrepreneurs with urban buyers, improving value chain efficiency",
     ],
+    documentUrl: "/Axis Moves.pdf",
+    documentLabel: "View Case Study",
   },
   {
     id: 1,

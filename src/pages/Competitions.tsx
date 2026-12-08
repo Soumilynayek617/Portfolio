@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FiAward, FiStar, FiTarget, FiTerminal } from 'react-icons/fi';
+import { FiAward, FiStar, FiTarget, FiTerminal, FiFileText, FiExternalLink } from 'react-icons/fi';
 import AnimatedSection from '../components/AnimatedSection';
 import { competitions } from '../data/portfolio';
 
@@ -54,7 +54,7 @@ const Competitions = () => (
 
     <section className="section" style={{ paddingTop: 0, paddingBottom: 120 }}>
       <div className="container">
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(340px, 1fr))', gap: 28 }}>
+        <div className="competitions-grid">
           {competitions.map((comp, i) => (
             <AnimatedSection key={comp.id} delay={i * 0.1}>
               <motion.div className="glass"
@@ -114,12 +114,47 @@ const Competitions = () => (
                     </li>
                   ))}
                 </ul>
+
+                {'documentUrl' in comp && comp.documentUrl && (
+                  <a
+                    href={encodeURI(comp.documentUrl)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-ghost"
+                    style={{
+                      marginTop: 6,
+                      width: 'fit-content',
+                      padding: '8px 16px',
+                      fontSize: '0.8rem',
+                      color: comp.accentColor,
+                      borderColor: `${comp.accentColor}44`,
+                      background: `${comp.accentColor}12`,
+                    }}
+                  >
+                    <FiFileText size={14} />
+                    {comp.documentLabel || 'View Document'}
+                    <FiExternalLink size={13} />
+                  </a>
+                )}
               </motion.div>
             </AnimatedSection>
           ))}
         </div>
       </div>
     </section>
+
+    <style>{`
+      .competitions-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+      }
+      @media (max-width: 768px) {
+        .competitions-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    `}</style>
   </div>
 );
 
