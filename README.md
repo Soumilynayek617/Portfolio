@@ -10,7 +10,7 @@
 [![Vite](https://img.shields.io/badge/Vite-8-E2AB7F?style=for-the-badge&logo=vite&logoColor=252129)](https://vite.dev/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-12-3A353F?style=for-the-badge&logo=framer&logoColor=F1ECE1)](https://www.framer.com/motion/)
 
-[LinkedIn](https://www.linkedin.com/in/soumily-nayek-1a57252b6/) · [GitHub](https://github.com/Soumilynayek617) · [Email](mailto:soumilynayek05@gmail.com)
+[Live Portfolio](https://soumily.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/soumily-nayek-1a57252b6/) · [GitHub](https://github.com/Soumilynayek617) · [Email](mailto:soumilynayek05@gmail.com)
 
 </div>
 
