@@ -47,15 +47,15 @@ const CustomCursor = () => {
     const onEnter = () => {
       ball.style.transform     = 'translate(-50%, -50%) scale(1.6)';
       follower.style.transform = 'translate(-50%, -50%) scale(1.8)';
-      follower.style.borderColor = 'rgba(139, 92, 246, 0.9)';
-      follower.style.background  = 'rgba(139, 92, 246, 0.08)';
+      follower.style.borderColor = 'rgba(226, 171, 127, 0.9)';
+      follower.style.background  = 'rgba(226, 171, 127, 0.08)';
       trail.style.transform      = 'translate(-50%, -50%) scale(2)';
     };
 
     const onLeave = () => {
       ball.style.transform     = 'translate(-50%, -50%) scale(1)';
       follower.style.transform = 'translate(-50%, -50%) scale(1)';
-      follower.style.borderColor = 'rgba(59, 130, 246, 0.6)';
+      follower.style.borderColor = 'rgba(192, 88, 80, 0.65)';
       follower.style.background  = 'transparent';
       trail.style.transform      = 'translate(-50%, -50%) scale(1)';
     };
@@ -96,7 +96,7 @@ const CustomCursor = () => {
           width: 80,
           height: 80,
           borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(59,130,246,0.18) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(192,88,80,0.2) 0%, transparent 70%)',
           pointerEvents: 'none',
           zIndex: 99996,
           transform: 'translate(-50%, -50%)',
@@ -112,13 +112,13 @@ const CustomCursor = () => {
           position: 'fixed',
           width: 44,
           height: 44,
-          border: '1.5px solid rgba(59, 130, 246, 0.6)',
+          border: '1.5px solid rgba(192, 88, 80, 0.65)',
           borderRadius: '50%',
           pointerEvents: 'none',
           zIndex: 99997,
           transform: 'translate(-50%, -50%)',
           transition: 'transform 0.35s cubic-bezier(0.34,1.56,0.64,1), border-color 0.25s ease, background 0.25s ease',
-          boxShadow: '0 0 16px rgba(59,130,246,0.25), inset 0 0 16px rgba(59,130,246,0.04)',
+          boxShadow: '0 0 16px rgba(192,88,80,0.25), inset 0 0 16px rgba(226,171,127,0.06)',
           backdropFilter: 'blur(1px)',
         }}
       />
@@ -131,12 +131,12 @@ const CustomCursor = () => {
           width: 16,
           height: 16,
           borderRadius: '50%',
-          background: 'radial-gradient(circle at 35% 35%, #a5f3fc, #3B82F6)',
+          background: 'radial-gradient(circle at 35% 35%, #F1ECE1, #C05850)',
           pointerEvents: 'none',
           zIndex: 99999,
           transform: 'translate(-50%, -50%)',
           transition: 'transform 0.18s cubic-bezier(0.34,1.56,0.64,1)',
-          boxShadow: '0 0 12px rgba(59,130,246,0.7), 0 0 4px rgba(165,243,252,0.9)',
+          boxShadow: '0 0 12px rgba(192,88,80,0.7), 0 0 4px rgba(241,236,225,0.85)',
         }}
       />
     </>

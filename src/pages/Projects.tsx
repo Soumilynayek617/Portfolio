@@ -42,12 +42,12 @@ const Projects = () => {
                   onClick={() => setFilter(cat)}
                   style={{
                     background: filter === cat
-                      ? 'linear-gradient(135deg, #3B82F6, #8B5CF6)'
+                      ? 'linear-gradient(135deg, #C05850, #E2AB7F)'
                       : 'var(--glass-bg)',
                     border: filter === cat
                       ? '1px solid transparent'
                       : '1px solid var(--glass-border)',
-                    color: filter === cat ? 'white' : 'var(--text-secondary)',
+                    color: filter === cat ? '#252129' : 'var(--text-secondary)',
                     padding: '8px 20px',
                     borderRadius: 50,
                     fontFamily: 'Space Grotesk',
@@ -56,7 +56,7 @@ const Projects = () => {
                     cursor: 'none',
                     backdropFilter: 'blur(10px)',
                     transition: 'all 0.2s ease',
-                    boxShadow: filter === cat ? '0 4px 20px rgba(59,130,246,0.3)' : 'none',
+                    boxShadow: filter === cat ? '0 4px 20px rgba(192,88,80,0.35)' : 'none',
                   }}
                 >
                   {cat}
@@ -84,7 +84,7 @@ const Projects = () => {
                   gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
                   gap: 40,
                   alignItems: 'center',
-                  borderColor: 'rgba(59,130,246,0.25)',
+                  borderColor: 'rgba(226,171,127,0.28)',
                   position: 'relative',
                   overflow: 'hidden',
                 }}
@@ -92,7 +92,7 @@ const Projects = () => {
                 {/* Background gradient */}
                 <div style={{
                   position: 'absolute', inset: 0,
-                  background: 'linear-gradient(135deg, rgba(59,130,246,0.04), rgba(139,92,246,0.04))',
+                  background: 'linear-gradient(135deg, rgba(192,88,80,0.06), rgba(226,171,127,0.06))',
                   pointerEvents: 'none',
                 }} />
 
@@ -104,9 +104,9 @@ const Projects = () => {
                       fontWeight: 700,
                       padding: '4px 14px',
                       borderRadius: 50,
-                      background: 'rgba(34,197,94,0.15)',
-                      border: '1px solid rgba(34,197,94,0.3)',
-                      color: '#4ade80',
+                      background: 'rgba(226,171,127,0.15)',
+                      border: '1px solid rgba(226,171,127,0.35)',
+                      color: '#E2AB7F',
                     }}>
                       {featured.category}
                     </span>
@@ -204,11 +204,13 @@ const Projects = () => {
                     height: 3,
                     background: `linear-gradient(90deg, ${project.color.replace('from-', '').replace(/\b(\w+-\d+)\b/g, (m) => {
                       const colorMap: Record<string, string> = {
-                        'orange-400': '#fb923c', 'red-500': '#ef4444',
-                        'blue-400': '#60a5fa', 'cyan-500': '#06b6d4',
-                        'teal-400': '#2dd4bf', 'green-500': '#22c55e',
-                        'purple-400': '#c084fc', 'indigo-600': '#4f46e5',
-                        'yellow-400': '#facc15', 'orange-500': '#f97316',
+                        'rose-500': '#C05850', 'amber-500': '#E2AB7F', 'amber-400': '#E2AB7F',
+                        'slate-400': '#8E96AB', 'slate-500': '#505668', 'slate-600': '#3A353F',
+                        'orange-400': '#E2AB7F', 'red-500': '#C05850',
+                        'blue-400': '#8E96AB', 'cyan-500': '#E2AB7F',
+                        'teal-400': '#505668', 'green-500': '#E2AB7F',
+                        'purple-400': '#C05850', 'indigo-600': '#505668',
+                        'yellow-400': '#E2AB7F', 'orange-500': '#C05850',
                       };
                       return colorMap[m] || m;
                     })})`,

@@ -36,7 +36,7 @@ const StatCard = ({ stat }: { stat: typeof stats[0] }) => {
     <div className="glass glass-hover" style={{ padding: '28px 24px', textAlign: 'center', minWidth: 140 }}>
       <span ref={ref} style={{
         display: 'block', fontFamily: 'Space Grotesk', fontSize: '2.2rem', fontWeight: 800,
-        background: 'linear-gradient(135deg, #3B82F6, #8B5CF6)',
+        background: 'linear-gradient(135deg, #C05850, #E2AB7F)',
         WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text', lineHeight: 1,
       }}>
         {decimals > 0 ? count.toFixed(2) : count}{stat.suffix}
@@ -78,7 +78,7 @@ const Home = () => {
         if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
         if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
         ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(139, 92, 246, ${p.a})`; ctx.fill();
+        ctx.fillStyle = `rgba(226, 171, 127, ${p.a})`; ctx.fill();
       });
       for (let i = 0; i < particles.length; i++) {
         for (let j = i + 1; j < particles.length; j++) {
@@ -86,7 +86,7 @@ const Home = () => {
           const dist = Math.sqrt(dx * dx + dy * dy);
           if (dist < 100) {
             ctx.beginPath(); ctx.moveTo(particles[i].x, particles[i].y); ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(59, 130, 246, ${0.08 * (1 - dist / 100)})`; ctx.lineWidth = 0.5; ctx.stroke();
+            ctx.strokeStyle = `rgba(192, 88, 80, ${0.1 * (1 - dist / 100)})`; ctx.lineWidth = 0.5; ctx.stroke();
           }
         }
       }
@@ -111,7 +111,7 @@ const Home = () => {
 
             {/* Badge */}
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="section-tag">
-              ✦ IIT Kharagpur · 23MI10048
+              ✦ IIT Kharagpur · {personal.rollNo}
             </motion.div>
 
             {/* Name */}
@@ -123,7 +123,7 @@ const Home = () => {
                     className="font-sora"
                     style={{
                       fontSize: 'clamp(3rem, 9vw, 7rem)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.03em',
-                      background: wi === 0 ? 'linear-gradient(135deg, #E5E7EB, #9CA3AF)' : 'linear-gradient(135deg, #3B82F6, #8B5CF6, #06B6D4)',
+                      background: wi === 0 ? 'linear-gradient(135deg, #F1ECE1, #E2AB7F)' : 'linear-gradient(135deg, #C05850, #E2AB7F)',
                       WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text',
                     }}>
                     {word}
@@ -172,9 +172,9 @@ const Home = () => {
                   }}
                   onMouseEnter={e => {
                     const el = e.currentTarget as HTMLElement;
-                    el.style.borderColor = 'var(--accent-blue)';
-                    el.style.color = 'var(--accent-blue)';
-                    el.style.boxShadow = '0 0 20px rgba(59,130,246,0.3)';
+                    el.style.borderColor = 'var(--palette-terracotta)';
+                    el.style.color = 'var(--palette-sand)';
+                    el.style.boxShadow = '0 0 20px rgba(192, 88, 80, 0.35)';
                   }}
                   onMouseLeave={e => {
                     const el = e.currentTarget as HTMLElement;

@@ -56,15 +56,15 @@ const BackToTop = () => {
             width: 52,
             height: 52,
             borderRadius: '50%',
-            background: 'linear-gradient(135deg, #3B82F6, #8B5CF6)',
+            background: 'linear-gradient(135deg, #C05850, #E2AB7F)',
             border: 'none',
             cursor: 'none',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             zIndex: 900,
-            boxShadow: '0 8px 32px rgba(59,130,246,0.45)',
-            color: 'white',
+            boxShadow: '0 8px 32px rgba(192, 88, 80, 0.45)',
+            color: '#252129',
           }}
           aria-label="Back to top"
         >

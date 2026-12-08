@@ -4,38 +4,38 @@
 
 export const personal = {
   name: "Soumily Nayek",
-  title: "Product Manager · Business Developer · Tech Enthusiast",
-  subtitle: "B.Tech. Mining Engineering · IIT Kharagpur",
-  rollNo: "23MI10048",
+  title: "Aspiring Product Manager · Business Developer · Tech Enthusiast",
+  subtitle: "B.Tech. (Hons.) in Mining Engineering · IIT Kharagpur",
+  rollNo: "23M110048",
   email: "soumilynayek05@gmail.com",
-  phone: "+91 89720 17509",
+  phone: "+91-8972017509",
   location: "IIT Kharagpur, West Bengal, India",
   linkedin: "https://www.linkedin.com/in/soumily-nayek-1a57252b6/",
   github: "https://github.com/Soumilynayek617",
-  bio: `I'm a B.Tech student in Mining Engineering at IIT Kharagpur, with strong interests in Product Management and Business Development. I enjoy solving real-world problems by combining technical skills with user-centric thinking and data-driven strategies. 
-My experience includes conducting product research, optimizing user journeys, building AI-powered automation, and geospatial data analysis. These roles have strengthened my skills in Python, market analysis, and product strategy. 
-Skilled in C++, Python, JavaScript, and React.js, I'm driven to apply technology and strategy to create meaningful impact.`,
+  bio: `I'm a B.Tech. (Hons.) student in Mining Engineering at IIT Kharagpur, aspiring to build high-impact products at the intersection of Product Management, Analytics, and Business Development.
+My experience spans conducting WCAG accessibility audits, benchmarking fintech platforms, structuring PRDs, building AI-powered automation workflows with Gemini API and n8n, and scaling cross-border vendor operations.
+Skilled in Python, SQL, C++, Power BI, Tableau, and Figma, I combine first-principles problem solving with user-centric thinking and data-driven execution.`,
   resumeUrl: "/CV.pdf",
 };
 
 export const stats = [
-  { label: "Projects", value: 8, suffix: "+" },
-  { label: "Internships", value: 5, suffix: "+" },
-  { label: "Competitions", value: 5, suffix: "+" },
+  { label: "Projects", value: 7, suffix: "+" },
+  { label: "Internships", value: 7, suffix: "" },
+  { label: "Competitions", value: 7, suffix: "" },
   { label: "Leadership Roles", value: 3, suffix: "" },
 ];
 
 export const education = [
   {
-    degree: "B. Tech. (Hons.) in Mining Engineering",
+    degree: "B.Tech. (Hons.) in Mining Engineering",
     institute: "Indian Institute of Technology Kharagpur",
-    year: "2023 – 2027",
+    year: "2023 – 2028",
     highlight: true,
   },
   {
     degree: "Higher Secondary Examination",
     institute: "Vidyasagar Vidyapith Girls' High School",
-    year: "2021 – 2023",
+    year: "2023",
     highlight: false,
   },
   {
@@ -50,37 +50,46 @@ export const whatIDo = [
   {
     title: "Product Management",
     description:
-      "Managing user stories, conducting market research, defining PRDs, and aligning features with user needs and business goals.",
+      "Structuring PRDs, prioritizing P0–P2 UX fixes, benchmarking competitors, and aligning roadmaps with user and business goals.",
   },
   {
-    title: "Business Development",
+    title: "Product Analytics",
     description:
-      "Sourcing vendors, analyzing pricing, expanding supply-side operations, and finding strategic growth opportunities.",
+      "Running A/B tests, cohort & funnel analysis, hypothesis testing, and SQL/Python/Power BI-driven decision making.",
   },
   {
-    title: "Product Design",
+    title: "UX Audits & Design",
     description:
-      "Creating user-centered digital experiences with deep UX research, wireframing, and visual storytelling.",
+      "Conducting WCAG accessibility testing, user research, Figma wireframing, and eKYC/onboarding journey optimization.",
   },
   {
     title: "AI & Automation",
     description:
-      "Developing AI agents, API integrations, and workflow automation using Python and LLM APIs.",
+      "Engineering AI agents, Gemini API sentiment triage, and n8n/Trello/Telegram workflow automations.",
   },
   {
-    title: "Web Development",
+    title: "Business Development",
     description:
-      "Building responsive, performant web apps using modern HTML, CSS, JavaScript, and React.js.",
+      "Sourcing global vendors, benchmarking pricing, managing 200+ product onboardings, and expanding supply-side pipelines.",
   },
   {
-    title: "Data Analysis",
+    title: "Web & Tech Execution",
     description:
-      "Translating complex data into actionable insights through Python-powered analysis and visualization.",
+      "Building responsive web experiences and analytical scripts using HTML, CSS, JavaScript, Python, and C++.",
   },
 ];
 
 export const traits = [
-  "Product Strategist", "Problem Solver","Competitor Research","PRD","Wireframing", "Data Driven", "User Analyst", "Market Analysis", "Initiative Taker", "Tech Enthusiast",
+  "First-Principles Problem Solving",
+  "Product Strategy",
+  "UX Audits & WCAG",
+  "PRD & Wireframing",
+  "Cohort & Funnel Analysis",
+  "Competitor Research",
+  "Stakeholder Alignment",
+  "AI Automation",
+  "Cross-Functional Leadership",
+  "Data Driven",
 ];
 
 // ============================================================
@@ -88,22 +97,96 @@ export const traits = [
 // ============================================================
 export const internships = [
   {
+    id: 7,
+    company: "Arihant Capital · Mumbai",
+    role: "Product Management Intern",
+    duration: "Jun 2026 – Aug 2026",
+    type: "Product Management",
+    initials: "AC",
+    color: "from-rose-500 to-amber-500",
+    accentColor: "#C05850",
+    description:
+      "Drove accessibility compliance, fintech platform benchmarking, IPO/ETF product documentation, and launch readiness for Arihant Plus.",
+    highlights: [
+      "Conducted WCAG accessibility testing across website modules, logging compliance defects & validating fixes through regression testing",
+      "Benchmarked 4 ETF platforms (Zerodha, Groww, Angel One, Upstox), audited 3 eKYC onboarding journeys to guide roadmap initiatives",
+      "Reviewed IPO BRD, Figma flows, structuring 15 product notes, tracking 26 ETF revamp tasks across stages for timely product rollouts",
+      "Evaluated Arihant Plus experience across 13 features, prioritizing P0–P2 UX fixes & roadmap recommendations for smooth launch",
+    ],
+    skills: ["WCAG Testing", "Competitor Benchmarking", "BRD & Product Notes", "Figma Flows", "P0–P2 Prioritization"],
+  },
+  {
     id: 1,
     company: "Cantilever Labs",
     role: "Product Management Intern",
     duration: "Apr 2025 – May 2025",
     type: "Product Management",
     initials: "CL",
-    color: "from-blue-500 to-violet-600",
-    accentColor: "#3B82F6",
+    color: "from-amber-400 to-rose-500",
+    accentColor: "#E2AB7F",
     description:
-      "Led user research and product optimization initiatives for an EdTech platform, driving significant engagement improvements.",
+      "Researched learner behavior and partnered with design & tech teams to revamp onboarding and boost engagement.",
     highlights: [
-      "Conducted thorough competitor and user research to design 7+ customized course modules for diverse user personas",
-      "Improved user engagement by 1.5x in one month by revamping the course journey and launching lead magnet pages",
-      "Redesigned onboarding for 50,000 users and developed automated course recommendations using user insights",
+      "Researched competitors and learner behavior to co-design 7+ tailored course modules for diverse student and jobseeker learners",
+      "Partnered with design & tech teams to revamp onboarding for 50,000 users and build automated data-driven course recommendations",
+      "Redesigned web pages and introduced lead magnets such as free course previews, lifting user engagement 1.5x within a single month",
     ],
-    skills: ["Product Strategy", "User Research", "UX Design", "Data Analysis", "Course Design"],
+    skills: ["Product Strategy", "User Research", "Onboarding Revamp", "Lead Magnets", "Course Design"],
+  },
+  {
+    id: 3,
+    company: "PM Ready",
+    role: "AI Agent Development & Product Analysis",
+    duration: "Nov 2025 – Jan 2026",
+    type: "AI & Product",
+    initials: "PMR",
+    color: "from-rose-500 to-slate-600",
+    accentColor: "#C05850",
+    description:
+      "Engineered AI-powered feedback triage and query escalation agents while conducting competitive product teardowns.",
+    highlights: [
+      "Engineered AI agent automating Google Form responses with instant email confirmations, Google Sheets sync and Telegram alerts",
+      "Built Gemini API sentiment triage for 1000+ feedback entries, automating positive/negative routing to Admin's Telegram & users",
+      "Automated query escalation via Trello card creation & Telegram alerts, streamlining easy & direct admin email replies to users' inbox",
+      "Conducted teardown of Lovable AI across 12+ different users & competitors, proposing MoSCoW-prioritized architectural UX solutions",
+    ],
+    skills: ["AI Agent Dev", "Gemini API", "Trello & Telegram API", "Product Teardown", "MoSCoW Prioritization"],
+  },
+  {
+    id: 6,
+    company: "Seekfactory",
+    role: "Business Development Intern",
+    duration: "Dec 2025 – Present",
+    type: "Business Development",
+    initials: "SF",
+    color: "from-amber-400 to-slate-600",
+    accentColor: "#E2AB7F",
+    description:
+      "Sourced global industrial machinery suppliers, structured product catalogs, and supported co-founder on procurement expansion.",
+    highlights: [
+      "Researched 500+ industrial machines and sourced global suppliers to streamline cross-border import operations and vendor pipelines",
+      "Managed 200+ product onboardings and structured catalogs, enhancing listing accuracy, searchability, accessibility and catalog flow",
+      "Supported co-founder across 50+ vendor sourcings, pricing benchmarks and supply expansion initiatives to scale procurement reach",
+    ],
+    skills: ["Vendor Sourcing", "Catalog Structuring", "Pricing Benchmarks", "Product Onboarding", "Cross-Border Ops"],
+  },
+  {
+    id: 5,
+    company: "InvestMates",
+    role: "Product Management Intern",
+    duration: "Jan 2025 – Mar 2025",
+    type: "Product Management",
+    initials: "IM",
+    color: "from-rose-500 to-amber-500",
+    accentColor: "#C05850",
+    description:
+      "Managed user stories, wireframing, and PRDs for 4+ new features, aligning with user needs and business goals.",
+    highlights: [
+      "Managed user stories, wireframing, and PRD for 4+ new features, aligning with user needs and business goals",
+      "Conducted market research and competitor analysis on more than 10 products, presenting findings to stakeholders",
+      "Designed a reward system for 25,000+ users and planned community analytics for influencer campaign tracking",
+    ],
+    skills: ["Product Management", "Wireframing", "Market Research", "Competitor Analysis", "User Stories", "PRD"],
   },
   {
     id: 2,
@@ -112,8 +195,8 @@ export const internships = [
     duration: "May 2025 – Jun 2025",
     type: "Research & Data",
     initials: "IIT",
-    color: "from-cyan-500 to-teal-600",
-    accentColor: "#06B6D4",
+    color: "from-slate-500 to-amber-500",
+    accentColor: "#E2AB7F",
     description:
       "Assessed telemedicine platforms for primary healthcare access under Prof. Shaili Singh, Vinod Gupta School of Management, IIT Kharagpur.",
     highlights: [
@@ -124,32 +207,14 @@ export const internships = [
     skills: ["Python", "Data Analysis", "Survey Design", "Data Visualization", "Healthcare UX"],
   },
   {
-    id: 3,
-    company: "PM Ready",
-    role: "AI Agent Development & Product Analysis",
-    duration: "Nov 2025 – Jan 2026",
-    type: "AI & Development",
-    initials: "PMR",
-    color: "from-purple-500 to-pink-600",
-    accentColor: "#8B5CF6",
-    description:
-      "Built AI-powered automation tools and conducted comprehensive product analysis for EdTech solutions.",
-    highlights: [
-      "Built AI agent automating Google Form responses triggering email, Telegram alerts, and Trello card creation",
-      "Integrated Gemini API to classify feedback sentiment and automate identification of positive and negative responses",
-      "Analyzed Lovable AI user feedback and competitor landscape to identify product gaps and proposed improvements",
-    ],
-    skills: ["AI Agent Dev", "Gemini API", "Python", "Product Analysis", "Automation"],
-  },
-  {
     id: 4,
     company: "IIT KGP — Prof. Rakesh Kumar, Dept. of Mining Engineering",
     role: "Research Intern — InSAR Land Subsidence",
     duration: "May 2025 – Present",
     type: "Research",
     initials: "KGP",
-    color: "from-green-500 to-emerald-600",
-    accentColor: "#10B981",
+    color: "from-slate-500 to-rose-500",
+    accentColor: "#8E96AB",
     description:
       "Under Prof. Rakesh Kumar, applied satellite-based InSAR techniques to detect and map land subsidence in mining zones.",
     highlights: [
@@ -159,42 +224,6 @@ export const internships = [
     ],
     skills: ["InSAR", "GIS", "Remote Sensing", "Python", "MATLAB", "QGIS"],
   },
-  {
-    id: 5,
-    company: "InvestMates",
-    role: "Product Management Intern",
-    duration: "Jan 2025 – Mar 2025",
-    type: "Product Management",
-    initials: "IM",
-    color: "from-indigo-500 to-blue-600",
-    accentColor: "#4F46E5",
-    description:
-      "Managed user stories, wireframing, and PRD for 4+ new features, aligning with user needs and business goals.",
-    highlights: [
-      "Managed user stories, wireframing, and PRD for 4+ new features, aligning with user needs and business goals",
-      "Conducted market research and competitor analysis on more than 10 products, presenting findings to stakeholders",
-      "Designed a reward system for 25,000+ users and planned community analytics for influencer campaign tracking",
-    ],
-    skills: ["Product Management", "Wireframing", "Market Research", "Competitor Analysis", "User Stories", "PRD"],
-  },
-  {
-    id: 6,
-    company: "Seekfactory",
-    role: "Business Development Intern",
-    duration: "Dec 2025 – Present",
-    type: "Business Development",
-    initials: "SF",
-    color: "from-emerald-500 to-teal-600",
-    accentColor: "#059669",
-    description:
-      "Researched industrial machinery and sourced supplier data globally to support cross-border import operations.",
-    highlights: [
-      "Researched industrial machinery and sourced supplier data globally to support cross-border import operations",
-      "Managed product onboarding, catalog structuring, improving website accuracy, accessibility, product listing",
-      "Assisted business development through vendor sourcing, pricing analysis, supply-side expansion with co-founder",
-    ],
-    skills: ["Business Development", "Market Research", "Vendor Sourcing", "Pricing Analysis", "Product Onboarding"],
-  },
 ];
 
 // ============================================================
@@ -202,12 +231,30 @@ export const internships = [
 // ============================================================
 export const projects = [
   {
+    id: 7,
+    title: "Analysing Telemedicine Platforms for Primary Healthcare",
+    description:
+      "Supervised by Prof. Shaili Singh (VGSoM, IIT Kharagpur). Surveyed 500 users and analyzed 10,000 unique user records using Python to validate market fit, segment user cohorts, and reduce onboarding friction by 25%.",
+    duration: "May 2025 – Jun 2025",
+    featured: true,
+    techStack: ["Python", "Data Analysis", "User Segmentation", "Survey Design", "Healthcare UX"],
+    keyFeatures: [
+      "Crafted and distributed targeted surveys for 500 users to gather feedback on telemedicine UX, reducing onboarding friction by 25%",
+      "Leveraged Python scripts to segment 3 distinct user groups, visualizing usage trends and computing robust telehealth adoption metrics",
+      "Performed comprehensive data analysis across 10,000 unique user records to validate market fit and identify 4 key feature improvements",
+    ],
+    github: "",
+    demo: "",
+    category: "Research",
+    color: "from-rose-500 to-amber-500",
+  },
+  {
     id: 1,
     title: "BioLoop — Urban Food Waste Management Platform",
     description:
       "A responsive multi-page website for an IoT-enabled circular product concept targeting urban food waste-to-energy conversion. Conceptualized for Anveshan Startup Challenge 1.0 at IIM Indore.",
     duration: "May 2025 – Jun 2025",
-    featured: true,
+    featured: false,
     techStack: ["HTML", "CSS", "JavaScript", "CSS Grid", "Flexbox"],
     keyFeatures: [
       "Responsive multi-page website with glassmorphism styling and gradient transitions",
@@ -219,7 +266,7 @@ export const projects = [
     github: "https://github.com/soumilynayek",
     demo: "",
     category: "Web App",
-    color: "from-green-400 to-emerald-600",
+    color: "from-amber-400 to-rose-500",
   },
   {
     id: 2,
@@ -257,7 +304,7 @@ export const projects = [
     github: "https://github.com/soumilynayek",
     demo: "",
     category: "Clone",
-    color: "from-blue-400 to-cyan-500",
+    color: "from-slate-400 to-amber-500",
   },
   {
     id: 4,
@@ -276,7 +323,7 @@ export const projects = [
     github: "https://github.com/soumilynayek",
     demo: "",
     category: "IoT",
-    color: "from-teal-400 to-green-500",
+    color: "from-amber-400 to-slate-500",
   },
   {
     id: 5,
@@ -295,7 +342,7 @@ export const projects = [
     github: "",
     demo: "",
     category: "Research",
-    color: "from-purple-400 to-indigo-600",
+    color: "from-rose-500 to-slate-600",
   },
   {
     id: 6,
@@ -323,14 +370,50 @@ export const projects = [
 // ============================================================
 export const competitions = [
   {
+    id: 6,
+    title: "Sundaram Pitch Fest: Product & Customer Experience Track",
+    event: "E-Cell, IIT Kharagpur",
+    date: "May 2025 – Jun 2025",
+    rank: "Product & CX Track",
+    rankType: "finalist" as const,
+    color: "from-rose-500 to-amber-500",
+    accentColor: "#C05850",
+    category: "Product & CX",
+    description:
+      "Reimagined insurance claims with a 3-tap, 60-second digital FNOL workflow, smart cashless garage routing, and WhatsApp Business self-service.",
+    highlights: [
+      "Designed a 3-tap, 60-second digital FNOL workflow integrating AI damage assessment to eliminate 12 manual data entry minutes",
+      "Suggested routing algorithm filtering large number of network garages to recommend 3 cashless garages, reducing claim costs by 40%",
+      "Integrated WhatsApp Business APIs driving over 60% self-service adoption, successfully decreasing call center loads from 80% to 40%",
+    ],
+  },
+  {
+    id: 7,
+    title: "Axis Moves 2025 | Case Study Competition",
+    event: "Axis Bank",
+    date: "May 2025",
+    rank: "Round 4 Qualifier",
+    rankType: "national" as const,
+    color: "from-amber-400 to-rose-500",
+    accentColor: "#E2AB7F",
+    category: "Case Study",
+    description:
+      "Architected Axis Grameen Tech, a hybrid physical-digital rural banking ecosystem for Axis Bank, advancing to Round 4.",
+    highlights: [
+      "Architected Axis Grameen Tech, hybrid physical-digital rural banking ecosystem for Axis Bank, & successfully advanced to Round 4",
+      "Designed vernacular app integrating IVR financial literacy modules, effectively empowering underserved low literacy rural demographics",
+      "Conceptualized digital marketplaces directly connecting rural micro entrepreneurs with urban buyers, improving value chain efficiency",
+    ],
+  },
+  {
     id: 1,
     title: "Anveshan Startup Challenge 1.0",
     event: "IIM Indore",
     date: "May 2025 – Jun 2025",
     rank: "Top 20 / 2300+ Teams",
     rankType: "national" as const,
-    color: "from-yellow-400 to-amber-500",
-    accentColor: "#F59E0B",
+    color: "from-amber-400 to-rose-500",
+    accentColor: "#E2AB7F",
     category: "Entrepreneurship",
     description:
       "Selected among the top 20 teams nationwide. Conceptualized BioLoop — an IoT-enabled circular economy system for urban food waste-to-energy conversion.",
@@ -347,8 +430,8 @@ export const competitions = [
     date: "Mar 2025",
     rank: "Top 6 / 50 Teams",
     rankType: "finalist" as const,
-    color: "from-green-400 to-teal-500",
-    accentColor: "#10B981",
+    color: "from-slate-400 to-amber-500",
+    accentColor: "#C05850",
     category: "Case Study",
     description:
       "Ranked in the top 6 out of 50 teams. Assessed ecological and social impacts of hilltop mining and proposed tech-based mitigation and sustainable planning strategies.",
@@ -365,8 +448,8 @@ export const competitions = [
     date: "May 2025 – Jun 2025",
     rank: "Participant",
     rankType: "participant" as const,
-    color: "from-blue-400 to-violet-500",
-    accentColor: "#6366F1",
+    color: "from-slate-400 to-rose-500",
+    accentColor: "#8E96AB",
     category: "Marketing & Strategy",
     description:
       "Evaluated market trends, benchmarked competitors, and shaped cultural brand messaging for improved regional engagement.",
@@ -383,15 +466,15 @@ export const competitions = [
     date: "Jan 2024",
     rank: "Final Round / 50+ Teams",
     rankType: "finalist" as const,
-    color: "from-cyan-400 to-blue-500",
-    accentColor: "#06B6D4",
+    color: "from-amber-400 to-slate-500",
+    accentColor: "#E2AB7F",
     category: "Competitive Programming",
     description:
       "Selected for the final round among 50+ teams. Solved advanced algorithmic problems using C++ under strict time constraints.",
     highlights: [
       "Selected for final round out of 50+ teams",
       "Solved advanced problems with C++ algorithms",
-    ]
+    ],
   },
   {
     id: 5,
@@ -400,8 +483,8 @@ export const competitions = [
     date: "May 2025",
     rank: "2nd Round",
     rankType: "participant" as const,
-    color: "from-red-400 to-pink-500",
-    accentColor: "#EF4444",
+    color: "from-rose-500 to-amber-500",
+    accentColor: "#C05850",
     category: "Strategy",
     description:
       "Designed phygital rural banking ecosystem to capture underserved markets and establish ESG leadership nationwide.",
@@ -414,96 +497,80 @@ export const competitions = [
 ];
 
 // ============================================================
-// SKILLS
+// SKILLS & EXPERTISE (Aligned with Updated CV)
 // ============================================================
 export const skillCategories = [
   {
-    name: "Product & Design",
-    color: "from-pink-500 to-rose-600",
-    accentColor: "#EC4899",
-    skills: [
-      { name: "Product Strategy", level: 85 },
-      { name: "UX Research", level: 80 },
-      { name: "Product Design", level: 78 },
-      { name: "Market Analysis", level: 82 },
-      { name: "Competitor Analysis", level: 80 },
-      { name: "Business Analysis", level: 75 },
+    name: "Product Management",
+    subtitle: "Strategy, research & roadmap execution",
+    accentColor: "#C05850",
+    items: [
+      "Product Strategy & Design",
+      "User Research",
+      "UX Audits",
+      "Experimentation",
+      "Competitor & Market Analysis",
     ],
   },
   {
-    name: "Frontend Development",
-    color: "from-blue-500 to-cyan-600",
-    accentColor: "#3B82F6",
-    skills: [
-      { name: "HTML5", level: 90 },
-      { name: "CSS3 / Glassmorphism", level: 88 },
-      { name: "JavaScript", level: 82 },
-      { name: "React.js", level: 75 },
-      { name: "Responsive Design", level: 88 },
+    name: "Analytics",
+    subtitle: "Metrics, experimentation & AI workflows",
+    accentColor: "#E2AB7F",
+    items: [
+      "PRD",
+      "A/B Testing",
+      "Cohort & Funnel Analysis",
+      "Product Analytics",
+      "Hypothesis Testing",
+      "AI Automation",
+      "Wireframing",
     ],
   },
   {
-    name: "Programming",
-    color: "from-violet-500 to-purple-600",
-    accentColor: "#8B5CF6",
-    skills: [
-      { name: "C++", level: 85 },
-      { name: "C", level: 78 },
-      { name: "Python", level: 80 },
-      { name: "C++ STL", level: 80 },
-      { name: "Data Structures & Algorithms", level: 75 },
+    name: "Languages & Software",
+    subtitle: "Engineering, BI & design tooling",
+    accentColor: "#8E96AB",
+    items: [
+      "Python",
+      "C++",
+      "SQL",
+      "Power BI",
+      "Tableau",
+      "HTML",
+      "CSS",
+      "JS",
+      "Figma",
+      "Canva",
+      "n8n",
+      "MS Excel",
+      "MS PPT",
     ],
   },
   {
-    name: "AI & Automation",
-    color: "from-teal-500 to-green-600",
-    accentColor: "#14B8A6",
-    skills: [
-      { name: "AI Agent Development", level: 75 },
-      { name: "API Integration", level: 78 },
-      { name: "Gemini API", level: 72 },
-      { name: "Workflow Automation", level: 75 },
-      { name: "Data Analysis & Visualization", level: 80 },
-    ],
-  },
-  {
-    name: "Tools & Software",
-    color: "from-orange-500 to-amber-600",
-    accentColor: "#F97316",
-    skills: [
-      { name: "VS Code", level: 92 },
-      { name: "Canva", level: 88 },
-      { name: "MS Excel", level: 82 },
-      { name: "SolidWorks", level: 70 },
-      { name: "QGIS / GIS Tools", level: 72 },
-      { name: "Trello", level: 80 },
-    ],
-  },
-  {
-    name: "Domain Expertise",
-    color: "from-stone-500 to-gray-600",
-    accentColor: "#78716C",
-    skills: [
-      { name: "Mining Engineering", level: 75 },
-      { name: "Remote Sensing / InSAR", level: 72 },
-      { name: "Geomechanics", level: 68 },
-      { name: "IoT / Arduino", level: 70 },
-      { name: "MATLAB", level: 65 },
+    name: "Soft Skills",
+    subtitle: "Leadership & structured problem solving",
+    accentColor: "#F1ECE1",
+    items: [
+      "First-Principles Problem Solving",
+      "Stakeholder Alignment",
+      "Cross-Functional Leadership",
+      "Communication",
+      "Adaptability",
     ],
   },
 ];
 
-export const floatingTech = [
-  "React", "Python", "JavaScript", "C++", "HTML5", "CSS3",
-  "Gemini API", "Arduino", "QGIS", "Canva", "Git", "Figma",
-];
-
-export const currentlyLearning = [
-  { name: "TypeScript" },
-  { name: "Next.js" },
-  { name: "Framer Motion" },
-  { name: "Three.js" },
-  { name: "Tailwind CSS" },
+export const coreToolkit = [
+  "Python",
+  "SQL",
+  "C++",
+  "Power BI",
+  "Tableau",
+  "Figma",
+  "n8n",
+  "Canva",
+  "HTML / CSS / JS",
+  "MS Excel",
 ];
 
 // ============================================================
@@ -512,16 +579,14 @@ export const currentlyLearning = [
 export const positions = [
   {
     id: 1,
-    role: "Core Team Head",
+    role: "Core Team Member",
     org: "Technology Mining Engineering Society (TechMES)",
     duration: "Jul 2024 – Present",
-    accentColor: "#3B82F6",
-    stats: "1000+ registrations · ₹7 Lakh+ sponsorship",
+    accentColor: "#C05850",
+    stats: "1000+ registrations · ₹7L+ sponsorship",
     highlights: [
-      "Contributed to society operations, coordinated publicity, and promoted events through communication strategies",
-      "Optimized website user experience; supported seminars, workshops, and outreach initiatives",
-      "Organized GreatStep 2025 fest with 1000+ registrations, 12 events, and ₹7 lakh+ sponsorship managed",
-      "Coordinated panel discussion with industry leaders, IDP challenge, and Rock Resilience event",
+      "Scaled GreatStep'25-26 fests to 1000+ registrations across 12 events, managing 7L+ sponsorship budgets, driving cross-team execution",
+      "Drove multi-campus growth across 14+ colleges & 6+ campuses through strategic outreach & cross-functional stakeholder alignment",
     ],
   },
   {
@@ -529,23 +594,23 @@ export const positions = [
     role: "Socio-Cultural Secretary",
     org: "Sarojini Naidu / Indira Gandhi Hall of Residence, IIT KGP",
     duration: "Jul 2024 – Apr 2025",
-    accentColor: "#EC4899",
-    stats: "350+ students · 20+ member team",
+    accentColor: "#E2AB7F",
+    stats: "350+ residents · 20+ member squad",
     highlights: [
-      "Oversaw socio-cultural events for 350+ students, encouraging inclusive inter-hall participation",
-      "Managed Stage Play, Rangoli, Elocution events; screened participants and ensured fairness",
+      "Spearheaded socio-cultural programming for 350+ residents, boosting cross-hall engagement across Stage Play, Rangoli & Elocution",
+      "Mentored a 20+ member Stage Play squad, standardizing screening workflows to ensure competitive readiness and smooth execution",
     ],
   },
   {
     id: 3,
     role: "Member",
-    org: "Bengali Technology Dramatics Society",
+    org: "Bengali Technology Dramatics Society (Druheen)",
     duration: "Aug 2023 – Present",
-    accentColor: "#8B5CF6",
-    stats: "300+ attendees",
+    accentColor: "#8E96AB",
+    stats: "400+ attendees",
     highlights: [
-      "Coordinated publicity campaigns, designed posters using Canva, and solicited sponsorships from nearby local brands",
-      "Performed in an audio play and managed audience engagement of 300+ attendees during the two-day fest Muktodhara",
+      "Acted and directed stage plays, and organized Muktodhara 2024 fest with 400+ attendees under Bengali Dramatics Society Druheen",
+      "Coordinated publicity campaigns, designed posters using Canva, and solicited sponsorships from local brands",
     ],
   },
 ];
@@ -553,46 +618,44 @@ export const positions = [
 export const activities = [
   {
     id: 1,
-    title: "Illumination Festival",
-    org: "IIT Kharagpur",
-    accentColor: "#F59E0B",
-    stat: "5,000+ lamps",
+    title: "NSS Unit Leader & Illumination",
+    org: "National Service Scheme, IIT KGP",
+    accentColor: "#C05850",
+    stat: "33 students · 5K+ lamps",
     description:
-      "Coordinated the creation of 5,000+ lamps and assembled large-scale structures for Illumination 2023 and 2024 festivals.",
+      "Led 33 students as NSS Unit Leader, and collaborated to craft and assemble 5K+ clay lamps for Illumination 2023–25.",
+  },
+  {
+    id: 2,
+    title: "IIM Indore & Smart India Hackathon",
+    org: "National Competitions",
+    accentColor: "#E2AB7F",
+    stat: "Top 20 nationwide · SIH 2025",
+    description:
+      "Selected among top 20 teams nationwide in IIM Indore's sustainability competition, and competed in Smart India Hackathon 2025.",
   },
   {
     id: 3,
-    title: "NSS Unit Leader",
-    org: "National Service Scheme, IIT KGP",
-    accentColor: "#10B981",
-    stat: "33 students led",
+    title: "Bengali Dramatics Society Druheen",
+    org: "IIT Kharagpur",
+    accentColor: "#8E96AB",
+    stat: "400+ attendees",
     description:
-      "Led 33 students as NSS Unit Leader; managed outreach events, social campaigns, and volunteering initiatives.",
-  },
-  {
-    id: 4,
-    title: "IIM Indore Sustainability Competition",
-    org: "IIM Indore",
-    accentColor: "#06B6D4",
-    stat: "Top 20 / 2300+ teams",
-    description:
-      "Selected among the top 20 teams nationwide in IIM Indore's sustainability case competition from 2300+ entries.",
+      "Acted and directed stage plays, and organized Muktodhara 2024 fest with 400+ attendees under Bengali Dramatics Society Druheen.",
   },
 ];
 
 export const coursework = [
-  "Mine Surveying & Geoinformatics",
-  "Development of Mineral Deposits",
-  "Industrial Noise and Human Vibration",
-  "Rock Mechanics",
-  "Solid Mechanics",
-  "Programming and Data Structures",
-  "Electrical Technology",
   "Probability and Statistics",
   "Advanced Calculus",
-  "Basic Electronics",
-  "Linear Algebra & Numerical Analysis",
+  "Linear Algebra, Numerical and Complex Analysis",
+  "Programming and Data Structures",
+  "Mine Surveying and Geoinformatics",
+  "Rock Mechanics",
+  "Solid Mechanics",
+  "Electrical Technology",
+  "Basic Engineering Mechanics",
   "Polymer Technology",
-  "Physics of Waves",
-  "Sociology of Economics Development",
+  "Sociology of Economic Development",
+  "Urban Sociology",
 ];

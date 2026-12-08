@@ -41,7 +41,7 @@ const Competitions = () => (
                 </div>
                 <span style={{
                   display: 'block', fontFamily: 'Space Grotesk', fontSize: '1.8rem', fontWeight: 800,
-                  background: 'linear-gradient(135deg, #3B82F6, #8B5CF6)',
+                  background: 'linear-gradient(135deg, #C05850, #E2AB7F)',
                   WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text',
                 }}>{s.val}</span>
                 <span style={{ color: 'var(--text-secondary)', fontSize: '0.82rem', fontFamily: 'Space Grotesk' }}>{s.label}</span>
@@ -81,7 +81,7 @@ const Competitions = () => (
                   </div>
                   <span style={{
                     fontFamily: 'Space Grotesk', fontSize: '0.72rem', fontWeight: 600, padding: '4px 12px',
-                    borderRadius: 50, background: 'rgba(59,130,246,0.1)', border: '1px solid rgba(59,130,246,0.25)',
+                    borderRadius: 50, background: 'rgba(226,171,127,0.12)', border: '1px solid rgba(226,171,127,0.28)',
                     color: 'var(--accent-cyan)',
                   }}>{comp.category}</span>
                 </div>

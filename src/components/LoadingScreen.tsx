@@ -26,7 +26,7 @@ const LoadingScreen = ({ onDone }: { onDone: () => void }) => {
       style={{
         position: 'fixed',
         inset: 0,
-        background: '#0B0F19',
+        background: '#252129',
         zIndex: 99999,
         display: 'flex',
         flexDirection: 'column',
@@ -48,7 +48,7 @@ const LoadingScreen = ({ onDone }: { onDone: () => void }) => {
         style={{
           fontSize: 'clamp(2rem, 5vw, 3.5rem)',
           fontWeight: 800,
-          background: 'linear-gradient(135deg, #3B82F6, #8B5CF6, #06B6D4)',
+          background: 'linear-gradient(135deg, #C05850, #E2AB7F, #F1ECE1)',
           WebkitBackgroundClip: 'text',
           WebkitTextFillColor: 'transparent',
           backgroundClip: 'text',
@@ -74,7 +74,7 @@ const LoadingScreen = ({ onDone }: { onDone: () => void }) => {
             className="progress-bar-fill"
             style={{
               width: `${Math.min(progress, 100)}%`,
-              background: 'linear-gradient(90deg, #3B82F6, #8B5CF6)',
+              background: 'linear-gradient(90deg, #C05850, #E2AB7F)',
             }}
           />
         </div>

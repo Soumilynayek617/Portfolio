@@ -57,10 +57,10 @@ const Navbar = () => {
           padding: '0 24px',
           transition: 'all 0.3s ease',
           background: scrolled
-            ? 'rgba(11, 15, 25, 0.85)'
+            ? 'rgba(37, 33, 41, 0.88)'
             : 'transparent',
           backdropFilter: scrolled ? 'blur(20px)' : 'none',
-          borderBottom: scrolled ? '1px solid rgba(255,255,255,0.06)' : 'none',
+          borderBottom: scrolled ? '1px solid rgba(241, 236, 225, 0.08)' : 'none',
         }}
       >
         <div style={{
@@ -79,7 +79,7 @@ const Navbar = () => {
                 fontFamily: 'Space Grotesk',
                 fontWeight: 800,
                 fontSize: '1.4rem',
-                background: 'linear-gradient(135deg, #3B82F6, #8B5CF6)',
+                background: 'linear-gradient(135deg, #C05850, #E2AB7F)',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
                 backgroundClip: 'text',
@@ -111,11 +111,11 @@ const Navbar = () => {
                     fontSize: '0.9rem',
                     padding: '8px 16px',
                     borderRadius: 50,
-                    color: isActive ? 'white' : 'var(--text-secondary)',
+                    color: isActive ? '#F1ECE1' : 'var(--text-secondary)',
                     background: isActive
-                      ? 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(139,92,246,0.2))'
+                      ? 'linear-gradient(135deg, rgba(192, 88, 80, 0.24), rgba(226, 171, 127, 0.18))'
                       : 'transparent',
-                    border: isActive ? '1px solid rgba(139,92,246,0.3)' : '1px solid transparent',
+                    border: isActive ? '1px solid rgba(226, 171, 127, 0.35)' : '1px solid transparent',
                     transition: 'all 0.2s ease',
                     cursor: 'none',
                   })}
@@ -190,9 +190,9 @@ const Navbar = () => {
               left: 0,
               right: 0,
               zIndex: 999,
-              background: 'rgba(11, 15, 25, 0.95)',
+              background: 'rgba(37, 33, 41, 0.96)',
               backdropFilter: 'blur(20px)',
-              borderBottom: '1px solid rgba(255,255,255,0.06)',
+              borderBottom: '1px solid rgba(241, 236, 225, 0.08)',
               padding: '20px 24px',
               display: 'flex',
               flexDirection: 'column',
@@ -217,9 +217,9 @@ const Navbar = () => {
                     fontSize: '1rem',
                     padding: '14px 20px',
                     borderRadius: 12,
-                    color: isActive ? 'white' : 'var(--text-secondary)',
-                    background: isActive ? 'rgba(59,130,246,0.15)' : 'transparent',
-                    border: isActive ? '1px solid rgba(59,130,246,0.3)' : '1px solid transparent',
+                    color: isActive ? '#F1ECE1' : 'var(--text-secondary)',
+                    background: isActive ? 'rgba(192, 88, 80, 0.18)' : 'transparent',
+                    border: isActive ? '1px solid rgba(226, 171, 127, 0.35)' : '1px solid transparent',
                   })}
                 >
                   {link.label}

@@ -41,12 +41,12 @@ const About = () => (
               <div style={{ position: 'relative' }}>
                 <div style={{
                   position: 'absolute', inset: -16, borderRadius: '50%',
-                  background: 'linear-gradient(135deg, rgba(59,130,246,0.3), rgba(139,92,246,0.3))',
+                  background: 'linear-gradient(135deg, rgba(192,88,80,0.3), rgba(226,171,127,0.3))',
                   filter: 'blur(20px)', animation: 'blobFloat 4s ease-in-out infinite',
                 }} />
                 <div style={{
                   position: 'absolute', inset: -4, borderRadius: '50%',
-                  background: 'linear-gradient(#0B0F19, #0B0F19) padding-box, linear-gradient(135deg, #3B82F6, #8B5CF6) border-box',
+                  background: 'linear-gradient(#252129, #252129) padding-box, linear-gradient(135deg, #C05850, #E2AB7F) border-box',
                   border: '2px solid transparent',
                 }} />
                 <img
@@ -55,7 +55,7 @@ const About = () => (
                   onError={e => {
                     const t = e.currentTarget; t.style.display = 'none';
                     const p = document.createElement('div');
-                    p.style.cssText = 'width:240px;height:240px;border-radius:50%;background:linear-gradient(135deg,#3B82F6,#8B5CF6);display:flex;align-items:center;justify-content:center;font-size:3rem;color:white;font-family:Space Grotesk,sans-serif;font-weight:800;';
+                    p.style.cssText = 'width:240px;height:240px;border-radius:50%;background:linear-gradient(135deg,#C05850,#E2AB7F);display:flex;align-items:center;justify-content:center;font-size:3rem;color:#252129;font-family:Space Grotesk,sans-serif;font-weight:800;';
                     p.textContent = 'SN';
                     t.parentNode?.insertBefore(p, t.nextSibling);
                   }}
@@ -130,12 +130,12 @@ const About = () => (
                 {/* Timeline dot */}
                 <div style={{
                   position: 'absolute', left: 10, top: 16, width: 28, height: 28, borderRadius: '50%', zIndex: 1,
-                  background: edu.highlight ? 'linear-gradient(135deg, #3B82F6, #8B5CF6)' : 'var(--bg-secondary)',
+                  background: edu.highlight ? 'linear-gradient(135deg, #C05850, #E2AB7F)' : 'var(--bg-secondary)',
                   border: '2px solid var(--accent-blue)',
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  boxShadow: edu.highlight ? '0 0 20px rgba(59,130,246,0.4)' : 'none',
+                  boxShadow: edu.highlight ? '0 0 20px rgba(192,88,80,0.4)' : 'none',
                 }}>
-                  <HiOutlineAcademicCap size={14} color={edu.highlight ? '#fff' : 'var(--accent-blue)'} />
+                  <HiOutlineAcademicCap size={14} color={edu.highlight ? '#252129' : 'var(--accent-blue)'} />
                 </div>
 
                 <div className="glass glass-hover" style={{ flex: 1, padding: '24px 28px' }}>
@@ -143,8 +143,8 @@ const About = () => (
                     <h3 style={{ fontFamily: 'Space Grotesk', fontSize: '1.05rem', fontWeight: 700 }}>{edu.degree}</h3>
                     {edu.highlight && (
                       <span style={{
-                        fontFamily: 'Space Grotesk', fontSize: '0.8rem', color: 'white', fontWeight: 600,
-                        background: 'linear-gradient(135deg, #3B82F6, #8B5CF6)', padding: '4px 14px', borderRadius: 50,
+                        fontFamily: 'Space Grotesk', fontSize: '0.8rem', color: '#252129', fontWeight: 700,
+                        background: 'linear-gradient(135deg, #C05850, #E2AB7F)', padding: '4px 14px', borderRadius: 50,
                       }}>Featured</span>
                     )}
                   </div>
@@ -176,8 +176,8 @@ const About = () => (
                   style={{ padding: '32px 28px', height: '100%' }}>
                   <div style={{
                     width: 48, height: 48, borderRadius: 14, marginBottom: 18,
-                    background: 'linear-gradient(135deg, rgba(59,130,246,0.15), rgba(139,92,246,0.15))',
-                    border: '1px solid rgba(59,130,246,0.2)',
+                    background: 'linear-gradient(135deg, rgba(192,88,80,0.16), rgba(226,171,127,0.16))',
+                    border: '1px solid rgba(226,171,127,0.25)',
                     display: 'flex', alignItems: 'center', justifyContent: 'center',
                   }}>
                     <Icon size={20} color="var(--accent-blue)" />

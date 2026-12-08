@@ -4,41 +4,48 @@
    CSS DESIGN SYSTEM — SOUMILY NAYEK PORTFOLIO
    ============================================================ */
 :root {
+  /* Palette #222: #3A353F, #505668, #F1ECE1, #C05850, #E2AB7F */
+  --palette-charcoal: #3A353F;
+  --palette-slate: #505668;
+  --palette-cream: #F1ECE1;
+  --palette-terracotta: #C05850;
+  --palette-sand: #E2AB7F;
+
   /* Colors */
-  --bg-primary: #0B0F19;
-  --bg-secondary: #111827;
-  --bg-card: rgba(255, 255, 255, 0.04);
-  --bg-card-hover: rgba(255, 255, 255, 0.07);
+  --bg-primary: #252129;
+  --bg-secondary: #3A353F;
+  --bg-card: rgba(58, 53, 63, 0.45);
+  --bg-card-hover: rgba(80, 86, 104, 0.45);
 
   /* Accent Palette */
-  --accent-blue: #3B82F6;
-  --accent-violet: #8B5CF6;
-  --accent-cyan: #06B6D4;
-  --accent-purple: #A78BFA;
-  --accent-pink: #EC4899;
-  --accent-teal: #14B8A6;
+  --accent-blue: #C05850;
+  --accent-violet: #E2AB7F;
+  --accent-cyan: #E2AB7F;
+  --accent-purple: #C05850;
+  --accent-pink: #C05850;
+  --accent-teal: #505668;
 
   /* Text */
-  --text-primary: #E5E7EB;
-  --text-secondary: #9CA3AF;
-  --text-muted: #6B7280;
+  --text-primary: #F1ECE1;
+  --text-secondary: rgba(241, 236, 225, 0.78);
+  --text-muted: rgba(241, 236, 225, 0.54);
 
   /* Glassmorphism */
-  --glass-bg: rgba(255, 255, 255, 0.05);
-  --glass-border: rgba(255, 255, 255, 0.10);
+  --glass-bg: rgba(58, 53, 63, 0.55);
+  --glass-border: rgba(241, 236, 225, 0.12);
   --glass-blur: blur(20px);
 
   /* Gradients */
-  --grad-blue-violet: linear-gradient(135deg, #3B82F6, #8B5CF6);
-  --grad-cyan-blue: linear-gradient(135deg, #06B6D4, #3B82F6);
-  --grad-violet-pink: linear-gradient(135deg, #8B5CF6, #EC4899);
-  --grad-hero: linear-gradient(135deg, #0B0F19 0%, #111827 50%, #0f172a 100%);
+  --grad-blue-violet: linear-gradient(135deg, #C05850, #E2AB7F);
+  --grad-cyan-blue: linear-gradient(135deg, #E2AB7F, #C05850);
+  --grad-violet-pink: linear-gradient(135deg, #505668, #C05850);
+  --grad-hero: linear-gradient(135deg, #252129 0%, #3A353F 55%, #2D2933 100%);
 
   /* Shadows */
-  --shadow-glow-blue: 0 0 40px rgba(59, 130, 246, 0.15);
-  --shadow-glow-violet: 0 0 40px rgba(139, 92, 246, 0.15);
-  --shadow-card: 0 25px 50px rgba(0, 0, 0, 0.5);
-  --shadow-card-hover: 0 35px 70px rgba(0, 0, 0, 0.7);
+  --shadow-glow-blue: 0 0 40px rgba(192, 88, 80, 0.2);
+  --shadow-glow-violet: 0 0 40px rgba(226, 171, 127, 0.18);
+  --shadow-card: 0 25px 50px rgba(15, 12, 18, 0.5);
+  --shadow-card-hover: 0 35px 70px rgba(15, 12, 18, 0.65);
 
   /* Spacing */
   --section-padding: 100px 0;
@@ -167,13 +174,14 @@ h1, h2, h3, h4, h5, h6 {
 
 .btn-primary {
   background: var(--grad-blue-violet);
-  color: white;
-  box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3);
+  color: #252129;
+  font-weight: 700;
+  box-shadow: 0 8px 32px rgba(192, 88, 80, 0.3);
 }
 
 .btn-primary:hover {
   transform: translateY(-3px) scale(1.02);
-  box-shadow: 0 16px 48px rgba(59, 130, 246, 0.5);
+  box-shadow: 0 16px 48px rgba(192, 88, 80, 0.48);
 }
 
 .btn-secondary {
@@ -185,22 +193,22 @@ h1, h2, h3, h4, h5, h6 {
 
 .btn-secondary:hover {
   background: var(--glass-bg);
-  border-color: var(--accent-blue);
+  border-color: var(--palette-terracotta);
   transform: translateY(-3px);
   box-shadow: var(--shadow-glow-blue);
 }
 
 .btn-ghost {
   background: transparent;
-  color: var(--accent-cyan);
-  border: 1px solid rgba(6, 182, 212, 0.3);
+  color: var(--palette-sand);
+  border: 1px solid rgba(226, 171, 127, 0.32);
   padding: 10px 20px;
   font-size: 0.85rem;
 }
 
 .btn-ghost:hover {
-  background: rgba(6, 182, 212, 0.1);
-  border-color: var(--accent-cyan);
+  background: rgba(226, 171, 127, 0.12);
+  border-color: var(--palette-sand);
   transform: translateY(-2px);
 }
 
@@ -219,9 +227,9 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--accent-cyan);
-  background: rgba(6, 182, 212, 0.1);
-  border: 1px solid rgba(6, 182, 212, 0.2);
+  color: var(--palette-sand);
+  background: rgba(226, 171, 127, 0.1);
+  border: 1px solid rgba(226, 171, 127, 0.25);
   border-radius: 50px;
   padding: 6px 16px;
   margin-bottom: 16px;
@@ -251,8 +259,8 @@ h1, h2, h3, h4, h5, h6 {
    ============================================================ */
 .grid-bg {
   background-image:
-    linear-gradient(rgba(59, 130, 246, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
+    linear-gradient(rgba(241, 236, 225, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(241, 236, 225, 0.03) 1px, transparent 1px);
   background-size: 60px 60px;
 }
 
@@ -263,14 +271,14 @@ h1, h2, h3, h4, h5, h6 {
   position: absolute;
   border-radius: 50%;
   filter: blur(80px);
-  opacity: 0.12;
+  opacity: 0.14;
   animation: blobFloat 8s ease-in-out infinite;
   pointer-events: none;
 }
 
-.blob-blue  { background: var(--accent-blue);   animation-delay: 0s; }
-.blob-violet { background: var(--accent-violet); animation-delay: -3s; }
-.blob-cyan  { background: var(--accent-cyan);   animation-delay: -5s; }
+.blob-blue  { background: var(--palette-terracotta); animation-delay: 0s; }
+.blob-violet { background: var(--palette-sand);      animation-delay: -3s; }
+.blob-cyan  { background: var(--palette-slate);      animation-delay: -5s; }
 
 @keyframes blobFloat {
   0%, 100% { transform: translate(0, 0) scale(1); }
@@ -284,7 +292,7 @@ h1, h2, h3, h4, h5, h6 {
 .progress-bar-track {
   width: 100%;
   height: 6px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(241, 236, 225, 0.1);
   border-radius: 3px;
   overflow: hidden;
 }
@@ -311,9 +319,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .tag:hover {
-  border-color: var(--accent-blue);
-  color: var(--accent-blue);
-  background: rgba(59, 130, 246, 0.08);
+  border-color: var(--palette-terracotta);
+  color: var(--palette-sand);
+  background: rgba(192, 88, 80, 0.12);
 }
 
 /* ============================================================

@@ -158,8 +158,8 @@ const Extracurricular = () => (
           <motion.div className="glass" whileHover={{ scale: 1.01 }}
             style={{
               padding: '60px 48px', textAlign: 'center',
-              background: 'linear-gradient(135deg, rgba(59,130,246,0.06), rgba(139,92,246,0.06))',
-              borderColor: 'rgba(59,130,246,0.2)',
+              background: 'linear-gradient(135deg, rgba(192,88,80,0.08), rgba(226,171,127,0.08))',
+              borderColor: 'rgba(226,171,127,0.25)',
             }}>
             <span className="section-tag">Let's Connect</span>
             <h2 style={{ fontFamily: 'Space Grotesk', fontSize: 'clamp(1.5rem, 3vw, 2.5rem)', fontWeight: 800, marginTop: 16, marginBottom: 16 }}>

@@ -1,148 +1,278 @@
-import { useRef, useEffect, useState } from 'react';
-import { motion, useInView } from 'framer-motion';
-import { FiLayers, FiCode, FiCpu, FiTool, FiPackage, FiZap } from 'react-icons/fi';
+import { useState } from 'react';
+import { motion } from 'framer-motion';
+import { FiCompass, FiBarChart2, FiTerminal, FiUsers, FiCheckCircle } from 'react-icons/fi';
 import AnimatedSection from '../components/AnimatedSection';
-import { skillCategories, floatingTech, currentlyLearning } from '../data/portfolio';
+import { skillCategories, coreToolkit } from '../data/portfolio';
 
-// Map skill category names → icons
-const categoryIcons = [FiLayers, FiCode, FiCpu, FiZap, FiTool, FiPackage];
+const categoryIcons = [FiCompass, FiBarChart2, FiTerminal, FiUsers];
 
-const SkillBar = ({ name, level, delay = 0, accentColor }: { name: string; level: number; delay?: number; accentColor: string }) => {
-  const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { once: true });
-  const [animated, setAnimated] = useState(false);
+const Skills = () => {
+  const [selectedCategory, setSelectedCategory] = useState<string>('All');
 
-  useEffect(() => {
-    if (inView && !animated) setTimeout(() => setAnimated(true), delay * 1000);
-  }, [inView, delay, animated]);
+  const visibleCategories =
+    selectedCategory === 'All'
+      ? skillCategories
+      : skillCategories.filter(c => c.name === selectedCategory);
 
   return (
-    <div ref={ref} style={{ marginBottom: 14 }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 6 }}>
-        <span style={{ fontFamily: 'Space Grotesk', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>{name}</span>
-        <span style={{ fontFamily: 'Space Grotesk', fontSize: '0.78rem', color: accentColor, fontWeight: 600 }}>{level}%</span>
-      </div>
-      <div className="progress-bar-track">
-        <div className="progress-bar-fill" style={{
-          width: animated ? `${level}%` : '0%',
-          background: `linear-gradient(90deg, ${accentColor}, var(--accent-violet))`,
-          transition: `width 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) ${delay * 0.05}s`,
-        }} />
-      </div>
+    <div className="page-wrapper grid-bg">
+      <div className="blob blob-blue" style={{ width: 520, height: 520, top: '8%', right: '-10%' }} />
+      <div className="blob blob-violet" style={{ width: 420, height: 420, bottom: '12%', left: '-10%' }} />
+
+      {/* Header */}
+      <section className="section" style={{ paddingTop: 140, paddingBottom: 40 }}>
+        <div className="container">
+          <AnimatedSection>
+            <div className="section-header" style={{ marginBottom: 40 }}>
+              <span className="section-tag">Skills &amp; Expertise</span>
+              <h2 className="section-title">
+                Capabilities &amp; <span className="gradient-text">Toolkit</span>
+              </h2>
+              <p className="section-subtitle">
+                Structured across product strategy, analytics, engineering software, and cross-functional leadership.
+              </p>
+            </div>
+          </AnimatedSection>
+
+          {/* Category Filter Pills */}
+          <AnimatedSection delay={0.12}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, justifyContent: 'center' }}>
+              {['All', ...skillCategories.map(c => c.name)].map(tab => {
+                const isActive = selectedCategory === tab;
+                return (
+                  <motion.button
+                    key={tab}
+                    whileHover={{ scale: 1.04 }}
+                    whileTap={{ scale: 0.97 }}
+                    onClick={() => setSelectedCategory(tab)}
+                    style={{
+                      padding: '9px 20px',
+                      borderRadius: 50,
+                      fontFamily: 'Space Grotesk',
+                      fontWeight: 600,
+                      fontSize: '0.84rem',
+                      cursor: 'none',
+                      border: isActive ? '1px solid transparent' : '1px solid var(--glass-border)',
+                      background: isActive
+                        ? 'linear-gradient(135deg, #C05850, #E2AB7F)'
+                        : 'var(--glass-bg)',
+                      color: isActive ? '#252129' : 'var(--text-secondary)',
+                      boxShadow: isActive ? '0 6px 24px rgba(192, 88, 80, 0.3)' : 'none',
+                      transition: 'all 0.25s ease',
+                    }}
+                  >
+                    {tab}
+                  </motion.button>
+                );
+              })}
+            </div>
+          </AnimatedSection>
+        </div>
+      </section>
+
+      {/* Editorial Bento Matrix */}
+      <section className="section" style={{ paddingTop: 20, paddingBottom: 60 }}>
+        <div className="container">
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+              gap: 24,
+            }}
+          >
+            {visibleCategories.map((cat) => {
+              const catIndex = skillCategories.findIndex(c => c.name === cat.name);
+              const Icon = categoryIcons[catIndex] ?? FiCompass;
+              const indexLabel = `0${catIndex + 1}`;
+
+              return (
+                <AnimatedSection key={cat.name} delay={catIndex * 0.08}>
+                  <motion.div
+                    className="glass"
+                    whileHover={{ y: -5, boxShadow: '0 28px 60px rgba(15, 12, 18, 0.55)' }}
+                    style={{
+                      padding: '32px 28px',
+                      height: '100%',
+                      position: 'relative',
+                      overflow: 'hidden',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 22,
+                      borderColor: 'var(--glass-border)',
+                      transition: 'border-color 0.3s ease',
+                    }}
+                  >
+                    {/* Top Accent Line */}
+                    <div
+                      style={{
+                        position: 'absolute',
+                        top: 0,
+                        left: 0,
+                        right: 0,
+                        height: 3,
+                        background: `linear-gradient(90deg, ${cat.accentColor}, transparent)`,
+                      }}
+                    />
+
+                    {/* Card Header */}
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 16 }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+                        <div
+                          style={{
+                            width: 46,
+                            height: 46,
+                            borderRadius: 14,
+                            background: `${cat.accentColor}1A`,
+                            border: `1.5px solid ${cat.accentColor}44`,
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            flexShrink: 0,
+                          }}
+                        >
+                          <Icon size={20} color={cat.accentColor} />
+                        </div>
+                        <div>
+                          <h3 style={{ fontFamily: 'Space Grotesk', fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-primary)' }}>
+                            {cat.name}
+                          </h3>
+                          <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginTop: 2 }}>
+                            {cat.subtitle}
+                          </p>
+                        </div>
+                      </div>
+
+                      <span
+                        style={{
+                          fontFamily: 'Space Grotesk',
+                          fontSize: '0.78rem',
+                          fontWeight: 700,
+                          color: cat.accentColor,
+                          background: `${cat.accentColor}15`,
+                          border: `1px solid ${cat.accentColor}33`,
+                          borderRadius: 50,
+                          padding: '4px 11px',
+                          letterSpacing: '0.06em',
+                        }}
+                      >
+                        {indexLabel}
+                      </span>
+                    </div>
+
+                    {/* Divider */}
+                    <div style={{ height: 1, background: 'var(--glass-border)' }} />
+
+                    {/* Skill Chips */}
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+                      {cat.items.map((skill, si) => (
+                        <motion.span
+                          key={skill}
+                          initial={{ opacity: 0, y: 8 }}
+                          whileInView={{ opacity: 1, y: 0 }}
+                          viewport={{ once: true }}
+                          transition={{ delay: si * 0.04 }}
+                          whileHover={{
+                            scale: 1.05,
+                            borderColor: cat.accentColor,
+                            backgroundColor: `${cat.accentColor}18`,
+                          }}
+                          style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: 7,
+                            padding: '8px 15px',
+                            borderRadius: 10,
+                            fontFamily: 'Space Grotesk',
+                            fontSize: '0.84rem',
+                            fontWeight: 500,
+                            color: 'var(--text-primary)',
+                            background: 'rgba(37, 33, 41, 0.55)',
+                            border: '1px solid rgba(241, 236, 225, 0.1)',
+                            transition: 'all 0.2s ease',
+                            cursor: 'default',
+                          }}
+                        >
+                          <FiCheckCircle size={13} color={cat.accentColor} style={{ flexShrink: 0 }} />
+                          {skill}
+                        </motion.span>
+                      ))}
+                    </div>
+
+                    {/* Footer count */}
+                    <div style={{ marginTop: 'auto', paddingTop: 6, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                      <span style={{ fontFamily: 'Space Grotesk', fontSize: '0.75rem', color: 'var(--text-muted)', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+                        {cat.items.length} Core Competencies
+                      </span>
+                    </div>
+                  </motion.div>
+                </AnimatedSection>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Core Tools & Software Strip */}
+      <section className="section" style={{ paddingTop: 20, paddingBottom: 120 }}>
+        <div className="container">
+          <AnimatedSection>
+            <div
+              className="glass"
+              style={{
+                padding: '40px 32px',
+                background: 'linear-gradient(135deg, rgba(58, 53, 63, 0.72), rgba(80, 86, 104, 0.35))',
+                borderColor: 'rgba(226, 171, 127, 0.22)',
+              }}
+            >
+              <div style={{ textAlign: 'center', marginBottom: 28 }}>
+                <span className="section-tag">Daily Stack</span>
+                <h3 style={{ fontFamily: 'Space Grotesk', fontSize: '1.45rem', fontWeight: 700, marginTop: 10 }}>
+                  Languages &amp; <span className="gradient-text">Software Ecosystem</span>
+                </h3>
+              </div>
+
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center' }}>
+                {coreToolkit.map((tool, i) => (
+                  <motion.div
+                    key={tool}
+                    initial={{ opacity: 0, scale: 0.9 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.04 }}
+                    whileHover={{ y: -3, borderColor: '#E2AB7F' }}
+                    style={{
+                      padding: '10px 20px',
+                      borderRadius: 50,
+                      background: 'rgba(37, 33, 41, 0.75)',
+                      border: '1px solid rgba(241, 236, 225, 0.14)',
+                      fontFamily: 'Space Grotesk',
+                      fontWeight: 600,
+                      fontSize: '0.86rem',
+                      color: '#F1ECE1',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: 8,
+                      transition: 'all 0.2s ease',
+                    }}
+                  >
+                    <span
+                      style={{
+                        width: 7,
+                        height: 7,
+                        borderRadius: '50%',
+                        background: i % 2 === 0 ? '#C05850' : '#E2AB7F',
+                      }}
+                    />
+                    {tool}
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          </AnimatedSection>
+        </div>
+      </section>
     </div>
   );
 };
-
-const Skills = () => (
-  <div className="page-wrapper grid-bg">
-    <div className="blob blob-blue"   style={{ width: 500, height: 500, top: '10%',   right: '-10%' }} />
-    <div className="blob blob-violet" style={{ width: 400, height: 400, bottom: '10%', left: '-10%' }} />
-
-    <section className="section" style={{ paddingTop: 140, paddingBottom: 60 }}>
-      <div className="container">
-        <AnimatedSection>
-          <div className="section-header">
-            <span className="section-tag">Expertise</span>
-            <h2 className="section-title">Skills &amp; <span className="gradient-text">Tech Stack</span></h2>
-            <p className="section-subtitle">A diverse set of technical and design skills honed through projects, internships, and research.</p>
-          </div>
-        </AnimatedSection>
-      </div>
-    </section>
-
-    <section className="section" style={{ paddingTop: 0, paddingBottom: 120 }}>
-      <div className="container">
-
-        {/* Floating tech pills */}
-        <AnimatedSection>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center', marginBottom: 64 }}>
-            {floatingTech.map((tech, i) => (
-              <motion.div key={tech} initial={{ opacity: 0, scale: 0.6 }} whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }} transition={{ delay: i * 0.06, type: 'spring', stiffness: 200 }}
-                whileHover={{ scale: 1.12, y: -5 }}
-                className="glass"
-                style={{
-                  padding: '9px 20px', borderRadius: 50,
-                  fontFamily: 'Space Grotesk', fontWeight: 600, fontSize: '0.85rem',
-                  color: 'var(--text-primary)', cursor: 'none',
-                  boxShadow: '0 4px 20px rgba(0,0,0,0.3)',
-                }}>
-                {tech}
-              </motion.div>
-            ))}
-          </div>
-        </AnimatedSection>
-
-        {/* Skill category cards */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 28, marginBottom: 64 }}>
-          {skillCategories.map((cat, ci) => {
-            const Icon = categoryIcons[ci];
-            return (
-              <AnimatedSection key={cat.name} delay={ci * 0.08}>
-                <div className="glass" style={{ padding: '28px 24px', height: '100%', position: 'relative', overflow: 'hidden' }}>
-                  <div style={{
-                    position: 'absolute', top: 0, left: 0, right: 0, height: 3,
-                    background: `linear-gradient(90deg, ${cat.accentColor}, var(--accent-violet))`,
-                  }} />
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24 }}>
-                    <div style={{
-                      width: 40, height: 40, borderRadius: 12,
-                      background: `${cat.accentColor}18`, border: `1.5px solid ${cat.accentColor}33`,
-                      display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    }}>
-                      <Icon size={18} color={cat.accentColor} />
-                    </div>
-                    <h3 style={{ fontFamily: 'Space Grotesk', fontSize: '1rem', fontWeight: 700 }}>{cat.name}</h3>
-                  </div>
-                  {cat.skills.map((skill, si) => (
-                    <SkillBar key={skill.name} name={skill.name} level={skill.level}
-                      delay={ci * 0.5 + si * 0.08} accentColor={cat.accentColor} />
-                  ))}
-                </div>
-              </AnimatedSection>
-            );
-          })}
-        </div>
-
-        {/* Currently Learning */}
-        <AnimatedSection>
-          <div className="glass" style={{
-            padding: '40px', borderColor: 'rgba(59,130,246,0.2)',
-            background: 'linear-gradient(135deg, rgba(59,130,246,0.05), rgba(139,92,246,0.05))',
-          }}>
-            <div style={{ textAlign: 'center', marginBottom: 32 }}>
-              <span className="section-tag">Currently Learning</span>
-              <h3 style={{ fontFamily: 'Space Grotesk', fontSize: '1.5rem', fontWeight: 700, marginTop: 12 }}>
-                What's Next on My <span className="gradient-text">Journey</span>
-              </h3>
-            </div>
-            <div style={{ display: 'flex', gap: 20, justifyContent: 'center', flexWrap: 'wrap' }}>
-              {currentlyLearning.map((item, i) => (
-                <motion.div key={item.name} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }} transition={{ delay: i * 0.1, type: 'spring' }}
-                  whileHover={{ scale: 1.08, y: -4 }} className="glass"
-                  style={{ padding: '14px 24px', borderRadius: 14, display: 'flex', alignItems: 'center', gap: 12, cursor: 'none', borderColor: 'rgba(59,130,246,0.2)' }}>
-                  <span style={{
-                    width: 8, height: 8, borderRadius: '50%', background: '#22c55e',
-                    boxShadow: '0 0 8px #22c55e', flexShrink: 0,
-                    animation: 'pulseDot 2s ease-in-out infinite',
-                  }} />
-                  <span style={{ fontFamily: 'Space Grotesk', fontWeight: 600, fontSize: '0.9rem' }}>{item.name}</span>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </AnimatedSection>
-      </div>
-    </section>
-
-    <style>{`
-      @keyframes pulseDot {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50%       { opacity: 0.5; transform: scale(0.75); }
-      }
-    `}</style>
-  </div>
-);
 
 export default Skills;
